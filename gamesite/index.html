@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RDR2 Role Play</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <style>
+        html {
+            scroll-behavior: smooth; /* плавный скролл */
+        }
+
+        .fullpage-section {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: #1a1a1a;
+            color: #f2f0eb;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .fullpage-section h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #b97734;
+        }
+
+        .fullpage-section p {
+            font-size: 20px;
+            max-width: 800px;
+            margin-bottom: 40px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+
+        .stats .stat span {
+            font-size: 36px;
+            font-weight: 700;
+            display: block;
+            color: #ff4e50;
+        }
+
+        .stats .stat p {
+            font-size: 16px;
+            color: #d1c9be;
+        }
+
+        .back-to-top {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: none;
+            background: #ff4e50;
+            color: #fff;
+            padding: 12px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 18px;
+            z-index: 9999;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        .back-to-top:hover {
+            background: #801e20;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div class="wrapper">
+
+        <header class="container">
+            <nav>
+                <ul>
+                    <li class="active"><a href="#">Главная</a></li>
+                    <li><a href="#news-section">Новости</a></li>
+                    <li><a href="#">Форум</a></li>
+                    <li><a href="#server-info" class="nav-btn">О сервере</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Главный экран -->
+        <div class="hero container">
+    <div class="hero--info">
+        <h2>NEXT GAME</h2>
+        <h1>RDR2 Role Play — твоя история на Диком Западе</h1>
+        <p>Наш сервер — это стабильный онлайн, активная и отзывчивая администрация, а также полностью честная экономика без Pay-to-Win. Мы ценим игру, а не донат</p>
+        <button class="btn">СКАЧАТЬ ЛАУНЧЕР</button>
+    </div>
+
+    <!-- Стрелка вниз -->
+    <div class="scroll-down">
+        
+        <a href="#launcher-gallery"><span>&#x25BC;</span></a>
+    </div>
+</div>
+
+<!-- Галерея -->
+<div id="launcher-gallery" class="launcher-gallery container">
+    <h2>Что тебя ждёт на нашем проекте</h2>
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="img/социумрдр2.jpeg" alt="Социум">
+            <div class="overlay">
+                <p>Встречай других игроков и участвуй в RP</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="img/природа.jpg" alt="Природа">
+            <div class="overlay">
+                <p>Исследуй просторы прерий и природу</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="img/деревнирдр2.jpg" alt="Деревни">
+            <div class="overlay">
+                <p>Посети деревни и города</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="img/лошадьрдр2.jpg" alt="Лошади">
+            <div class="overlay">
+                <p>Путешествуй верхом на лошади</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section id="news-section" class="news-section">
+  <div class="container">
+    <h2 class="news-title">Новости дня</h2>
+
+    <div class="news-grid">
+      
+      <!-- Новость 1 -->
+      <div class="news-card">
+        <h3>Ожидается мини-игра «Полигон»</h3>
+        <p>
+          В ней Вы должны будете сражаться против 100 человек,
+          но только единственный сможет забрать — <strong>золото!</strong>
+        </p>
+      </div>
+
+      <!-- Новость 2 -->
+      <div class="news-card">
+        <h3>Рестарт сервера</h3>
+        <p>
+          31.01.2026 в <strong>05:00 по МСК</strong>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+        <section id="server-info" class="fullpage-section">
+            <h2>О сервере RDR2 RP</h2>
+            <p>
+                RDR2 Role Play — это проект с качественным RP, честной экономикой и живой атмосферой Дикого Запада.
+                Здесь каждая история игрока имеет значение.
+            </p>
+            <div class="stats">
+                <div class="stat">
+                    <span>120+</span>
+                    <p>Игроков онлайн</p>
+                </div>
+                <div class="stat">
+                    <span>30+</span>
+                    <p>Активных банд</p>
+                </div>
+                <div class="stat">
+                    <span>500+</span>
+                    <p>RP-сессий</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
+
+<!-- Кнопка -->
+<div id="back-to-top">
+    <i class="circle-arrow"></i>
+</div>
+
+
+    <!-- JS для кнопки -->
+    <script>
+        const backToTop = document.getElementById("back-to-top");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 300) {
+                backToTop.style.display = "block";
+            } else {
+                backToTop.style.display = "none";
+            }
+        });
+
+        backToTop.addEventListener("click", (e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
+</body>
+</html>
+
+
